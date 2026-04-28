@@ -20,4 +20,8 @@ export type StatementSummary = {
   totalExpense: number;
   netResult: number;
   transactionCount: number;
+  topExpenseCounterparties: Array<{
+    counterparty: string;
+    totalExpense: number;
+  }>;
 };
