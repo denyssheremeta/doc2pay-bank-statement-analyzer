@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { FileUploader } from "@/components/file-uploader";
 import { SkippedRowsAlert } from "@/components/skipped-rows-alert";
 import { SummaryCards } from "@/components/summary-cards";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { TopCounterparties } from "@/components/top-counterparties";
 import { TransactionFilters } from "@/components/transaction-filters";
 import { TransactionsTable } from "@/components/transactions-table";
@@ -62,14 +63,17 @@ export default function Home() {
 
   return (
     <main className="mx-auto flex min-h-screen w-full max-w-6xl flex-col gap-6 px-4 py-8 sm:px-6 lg:px-8">
-      <header className="space-y-2">
-        <h1 className="text-3xl font-semibold tracking-tight">
-          Bank Statement Analyzer
-        </h1>
-        <p className="text-sm text-muted-foreground">
-          Upload a CSV bank statement, review transactions, and see a simple
-          financial summary.
-        </p>
+      <header className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+        <div className="space-y-2">
+          <h1 className="text-3xl font-semibold tracking-tight">
+            Bank Statement Analyzer
+          </h1>
+          <p className="text-sm text-muted-foreground">
+            Upload a CSV bank statement, review transactions, and see a simple
+            financial summary.
+          </p>
+        </div>
+        <ThemeToggle />
       </header>
 
       <FileUploader
