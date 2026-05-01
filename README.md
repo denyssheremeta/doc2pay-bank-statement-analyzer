@@ -35,6 +35,10 @@ npm run test
 - The calculation logic is covered by a Vitest test.
 - App state is handled locally with React state.
 
+## Demo
+
+[Demo link](https://doc2pay-bank-statement-analyzer.vercel.app/)
+
 ## Screenshot
 
 ![App screenshot](./screenshot.png)
